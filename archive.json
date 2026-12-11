@@ -1,0 +1,253 @@
+{
+  "profile": {
+    "full_name": "Peter Wayne Yenawine",
+    "birth_year": 1944,
+    "alma_mater": "Syracuse University (Industrial Design, College of Visual & Performing Arts)",
+    "current_studio": "Crystal Signatures, Inc.",
+    "location": "Bethlehem, Pennsylvania",
+    "tagline": "Master Crystal Designer, Sculptor & Product Innovator",
+    "bio": "An American industrial and glass designer whose career spans seven years as a Master Designer at Steuben Glass, executive design leadership at The Franklin Mint and Swarovski, white-house diplomatic commissions through Pynn Corporation, and decades of custom architectural and commemorative crystal artistry at Crystal Signatures in Bethlehem, Pennsylvania."
+  },
+  "timeline": [
+    {
+      "id": "steuben-glass",
+      "era": "Steuben Glass",
+      "role": "Master Designer",
+      "location": "Corning, New York",
+      "years": "Late 1960s\u20131970s (7 Years)",
+      "summary": "Served seven years as a Master Designer at Steuben Glass in Corning, creating nearly thirty production and limited-edition crystal designs.",
+      "verified": false,
+      "verification_note": "Exact start/end years and full Steuben catalog numbers pending Rakow Research Library inquiry."
+    },
+    {
+      "id": "franklin-mint",
+      "era": "The Franklin Mint",
+      "role": "Director of Design",
+      "location": "Franklin Center, Pennsylvania",
+      "years": "1970s\u20131980s",
+      "summary": "Directed major sculptural and commemorative editions, collaborating closely with Jacques and Philippe Cousteau on oceanic crystal commissions.",
+      "verified": false,
+      "verification_note": "Confirm exact employment dates with family records."
+    },
+    {
+      "id": "swarovski-international",
+      "era": "Swarovski & International Houses",
+      "role": "Director of Design",
+      "location": "United States & Europe",
+      "years": "1980s",
+      "summary": "Served as Director of Design at Swarovski, with designs also executed by Val St. Lambert, Lenox, and Steuben.",
+      "verified": false,
+      "verification_note": "Confirm exact tenure dates with family records."
+    },
+    {
+      "id": "pynn-corporation",
+      "era": "Pynn Corporation",
+      "role": "Founder, President & Chief Designer",
+      "location": "Swarthmore, Pennsylvania",
+      "years": "1980s\u20131990s",
+      "summary": "Founded product development and crystal design firm Pynn Corporation; produced White House diplomatic gifts (including pieces preserved at the Ronald Reagan Presidential Library) and debuted an early 'Crystal Signatures' full-lead crystal collection in 1987.",
+      "verified": true
+    },
+    {
+      "id": "crystal-signatures",
+      "era": "Crystal Signatures, Inc.",
+      "role": "Founder, President & Chief Designer",
+      "location": "Bethlehem, Pennsylvania",
+      "years": "1997\u2013Present",
+      "summary": "Founded Bethlehem-based studio creating hand-crafted crystal awards, iconic trophies (ESPN ESPYs, RIAA Diamond/Platinum/Gold, George Arents Award), and patented memorial glass under Forever In Crystal.",
+      "verified": true
+    }
+  ],
+  "works": [
+    {
+      "id": "steuben-caterpillar-1970",
+      "title": "Caterpillar Figure",
+      "year": "1970",
+      "maker": "Steuben Glass",
+      "category": "Steuben Editions",
+      "description": "American crystal figure featuring a smiling segmented caterpillar with its head facing upward; signed Steuben on the underside.",
+      "image": "",
+      "sources": [
+        {
+          "label": "Sotheby's \u2013 American Crystal Caterpillar Figure",
+          "url": "https://www.sothebys.com/en/buy/_american-crystal-steuben-Peter-Yenawine-caterpillar-figure-1918"
+        }
+      ]
+    },
+    {
+      "id": "steuben-rotating-circles-1972",
+      "title": "Rotating Circles Sculpture",
+      "year": "1972",
+      "maker": "Steuben Glass",
+      "category": "Steuben Editions",
+      "description": "Geometric optical crystal sculpture designed during Yenawine's tenure at Steuben Glass in Corning, NY.",
+      "image": "",
+      "sources": [
+        {
+          "label": "MutualArt \u2013 Peter Yenawine Archive",
+          "url": "https://www.mutualart.com/Artist/Peter-Yenawine/496F3A59A8D16263"
+        }
+      ]
+    },
+    {
+      "id": "steuben-falcon-crystal-ball-1975",
+      "title": "Crystal Ball on Falcon Base",
+      "year": "1975",
+      "maker": "Steuben Glass",
+      "category": "Steuben Editions",
+      "description": "Signed and numbered limited edition of 100 combining a clear Steuben crystal sphere atop a sculpted silver falcon base.",
+      "image": "",
+      "sources": [
+        {
+          "label": "Auction Archive \u2013 1975 Steuben Limited Edition",
+          "url": "https://www.ebay.com/itm/235439853226"
+        }
+      ]
+    },
+    {
+      "id": "cousteau-oceanic-commission",
+      "title": "Cousteau Society Oceanic Crystal Sculpture",
+      "year": "1970s\u20131980s",
+      "maker": "The Franklin Mint",
+      "category": "Commemorative Commissions",
+      "description": "Created in direct collaboration with Jacques and Philippe Cousteau to represent the marine and oceanic world.",
+      "image": "",
+      "sources": [
+        {
+          "label": "Lehigh Valley Business Feature via Crystal Signatures (2013)",
+          "url": "https://www.crystalsignatures.com/crystal-signatures-featured-in-lehigh-valley-business/"
+        },
+        {
+          "label": "Syracuse International Film Festival 2013 Program (PDF)",
+          "url": "https://syracusefilmfest.com/wp-content/uploads/2023/12/SIFF_2013.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white-house-diplomatic-gifts",
+      "title": "White House State & Diplomatic Gifts",
+      "year": "1980s",
+      "maker": "Pynn Corporation",
+      "category": "Diplomatic Gifts",
+      "description": "Commissioned across four U.S. presidential administrations as official gifts of state, including Pynn Corporation records preserved in the Ronald Reagan Presidential Library (Case File GI001).",
+      "image": "",
+      "sources": [
+        {
+          "label": "Ronald Reagan Presidential Library \u2013 GI001 Case File (PDF)",
+          "url": "https://www.reaganlibrary.gov/public/2022-10/40-654-12019867-GI001-002-012-2022.pdf"
+        }
+      ]
+    },
+    {
+      "id": "george-arents-award",
+      "title": "George Arents Award",
+      "year": "Contemporary",
+      "maker": "Crystal Signatures, Inc.",
+      "category": "Iconic Trophies",
+      "description": "Syracuse University's highest alumni honor, designed by Yenawine based on his sculptural interpretation of George Arents.",
+      "image": "",
+      "sources": [
+        {
+          "label": "Syracuse University Cuse Community \u2013 Award and Artist",
+          "url": "https://cusecommunity.syr.edu/s/1632/17/interior.aspx?sid=1632&gid=2&pgid=2248"
+        }
+      ]
+    },
+    {
+      "id": "espn-espy-award",
+      "title": "ESPN ESPY Award",
+      "year": "Contemporary",
+      "maker": "Crystal Signatures, Inc.",
+      "category": "Iconic Trophies",
+      "description": "Hand-crafted optical crystal trophy produced by Crystal Signatures in Bethlehem, PA for ESPN's annual Excellence in Sports Performance Yearly Awards.",
+      "image": "",
+      "sources": [
+        {
+          "label": "About Crystal Signatures",
+          "url": "https://www.crystalsignatures.com/about-crystal-signatures/"
+        }
+      ]
+    },
+    {
+      "id": "riaa-diamond-platinum-gold",
+      "title": "RIAA Gold, Platinum & Diamond Awards",
+      "year": "Contemporary",
+      "maker": "Crystal Signatures, Inc.",
+      "category": "Iconic Trophies",
+      "description": "Custom crystal recording industry certifications, including the RIAA Diamond Award honoring sales of 10 million or more records.",
+      "image": "",
+      "sources": [
+        {
+          "label": "Signature Artists \u2013 Crystal Signatures",
+          "url": "https://www.crystalsignatures.com/signature-artists/"
+        }
+      ]
+    }
+  ],
+  "patents": [
+    {
+      "number": "US 10,905,616",
+      "title": "Method of preparing a likeness of a deceased human or animal",
+      "inventor": "Peter Wayne Yenawine",
+      "dates": "Issued 2021 (Forever In Crystal)",
+      "notes": "Memorial-glass technique hand-crafted in Bethlehem, PA by the artisans of Crystal Signatures.",
+      "url": "https://patents.justia.com/patents-by-us-classification/27/1"
+    },
+    {
+      "number": "US Patent Grant (Class 27/1)",
+      "title": "Glass object depression-grinding / memorial glass process",
+      "inventor": "Peter Wayne Yenawine",
+      "dates": "Filed March 11, 2020; Issued October 5, 2021",
+      "notes": "Related optical depression-grinding process for Forever In Crystal memorial pieces.",
+      "url": "https://foreverincrystal.com/our-story/"
+    }
+  ],
+  "philanthropy": [
+    {
+      "title": "LVH\u2013Muhlenberg Community Healing Garden",
+      "location": "Bethlehem, Pennsylvania",
+      "year": "2023",
+      "description": "Renovated community healing garden at Lehigh Valley Hospital\u2013Muhlenberg sparked by Yenawine's vision and anchored by one of his glass sculptures.",
+      "sources": [
+        {
+          "label": "LVHN News \u2013 Unveiling Announcement (Sept 27, 2023)",
+          "url": "https://www.lvhn.org/news/lehigh-valley-hospital-muhlenberg-unveils-new-community-healing-garden"
+        },
+        {
+          "label": "WDIY 88.1 FM \u2013 A Space for Healing Interview (Oct 20, 2023)",
+          "url": "https://www.wdiy.org/show/wellness-lehigh-valley/2023-10-20/a-space-for-healing-with-peter-yenawine-wellness-lv"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "title": "Peter Yenawine Designs and Shows His Years At Steuben",
+      "format": "Video",
+      "outlet": "YouTube Archive",
+      "year": "2013",
+      "url": "https://www.youtube.com/watch?v=9O36SyT7QLg"
+    },
+    {
+      "title": "Creating the Unforgettable: An Interview with Peter Yenawine",
+      "format": "Print Interview",
+      "outlet": "LEADERS Magazine",
+      "year": "2019",
+      "url": "https://www.leadersmag.com/issues/2019.3_Jul/Lifestyle/LEADERS-Peter-Yenawine-Crystal-Signatures.html"
+    },
+    {
+      "title": "A Space for Healing with Peter Yenawine",
+      "format": "Radio Interview",
+      "outlet": "WDIY 88.1 FM (Wellness Lehigh Valley)",
+      "year": "2023",
+      "url": "https://www.wdiy.org/show/wellness-lehigh-valley/2023-10-20/a-space-for-healing-with-peter-yenawine-wellness-lv"
+    },
+    {
+      "title": "Pynn Corp. of Swarthmore Feature ('Crystal Signatures' Collection)",
+      "format": "Newspaper Archive",
+      "outlet": "Upper Darby Sunday Times (p. 8)",
+      "year": "1987",
+      "url": "https://newspaperarchive.com/upper-darby-sunday-times-jun-14-1987-p-8/"
+    }
+  ]
+}
